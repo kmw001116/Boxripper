@@ -13,7 +13,7 @@ A 3D incremental game about ripping open parcels, selling what's inside, and pay
 | Tooling | Python (sound synthesis, translation tables, balance simulation) |
 | Platform | Windows |
 | Languages | English, Korean, Japanese, Chinese |
-| Version | v0.33.0 (in development) |
+| Version | v0.33.1 (in development) |
 
 This repository is a showcase. The full source is private; only selected code and screenshots are here.
 
@@ -30,8 +30,6 @@ This repository is a showcase. The full source is private; only selected code an
 | Your room | The town |
 |---|---|
 | ![Room](screenshots/en/room.jpg) | ![Town](screenshots/en/town.jpg) |
-
-Most screenshots are from v0.22, so the current version looks slightly different.
 
 ## Features
 
@@ -71,9 +69,9 @@ Problems found along the way:
 
 The bots' accuracy and buying decisions are assumptions, so real players will get different results.
 
-| Payoff guide (Korean) | Side job hint |
+| Debt and interest | Side job hint |
 |---|---|
-| ![Payoff guide](screenshots/debt.jpg) | ![Dog speech bubble](screenshots/en/dog.jpg) |
+| ![Debt and interest](screenshots/en/debt.jpg) | ![Dog speech bubble](screenshots/en/dog.jpg) |
 
 ## Automated UI checks
 
@@ -103,7 +101,7 @@ All rights reserved. Please do not use or redistribute the code or images withou
 | 도구 | Python (소리 합성, 번역표 생성, 밸런스 시뮬레이션) |
 | 플랫폼 | Windows |
 | 언어 | 한국어, English, 日本語, 中文 |
-| 현재 버전 | v0.33.0 (개발 중) |
+| 현재 버전 | v0.33.1 (개발 중) |
 
 이 저장소는 소개용입니다. 전체 소스는 비공개이고, 여기에는 코드 일부와 스크린샷만 있습니다.
 
@@ -124,8 +122,6 @@ All rights reserved. Please do not use or redistribute the code or images withou
 | 도감 |
 |---|
 | ![도감](screenshots/collection.jpg) |
-
-스크린샷은 대부분 v0.22 기준이라 지금 버전과 조금 다를 수 있습니다.
 
 ### 주요 내용
 
