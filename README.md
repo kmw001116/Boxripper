@@ -13,7 +13,7 @@ A 3D incremental game about ripping open parcels, selling what's inside, and pay
 | Tooling | Python (sound synthesis, translation tables, balance simulation) |
 | Platform | Windows |
 | Languages | English, Korean, Japanese, Chinese |
-| Version | v0.34.21 (in development) |
+| Version | v0.34.22 (in development) |
 
 This repository is a showcase. The full source is private; only selected code and screenshots are here.
 
@@ -102,7 +102,7 @@ All rights reserved. Please do not use or redistribute the code or images withou
 | 도구 | Python (소리 합성, 번역표 생성, 밸런스 시뮬레이션) |
 | 플랫폼 | Windows |
 | 언어 | 한국어, English, 日本語, 中文 |
-| 현재 버전 | v0.34.21 (개발 중) |
+| 현재 버전 | v0.34.22 (개발 중) |
 
 이 저장소는 소개용입니다. 전체 소스는 비공개이고, 여기에는 코드 일부와 스크린샷만 있습니다.
 
