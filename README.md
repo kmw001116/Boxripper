@@ -13,7 +13,7 @@ A 3D incremental game about ripping open parcels, selling what's inside, and pay
 | Tooling | Python (sound synthesis, translation tables, balance simulation) |
 | Platform | Windows |
 | Languages | English, Korean, Japanese, Chinese |
-| Version | v0.34.22 (in development) |
+| Version | v0.36.0 (in development) |
 
 This repository is a showcase. The full source is private; only selected code and screenshots are here.
 
@@ -37,6 +37,10 @@ This repository is a showcase. The full source is private; only selected code an
 - 110 skills, a credit shop, hired staff and a coin market
 - 10 rounds of debt payments. Bankruptcy resets the run but keeps credit upgrades and the item collection
 - A first-person room and town to walk around
+- Rainy days with rain, splashes, wet roads and rain sound. A roof-height map keeps the rain out from under roofs and awnings
+
+![Rainy day](screenshots/rain.jpg)
+
 - A debt notice, to-do list and cutting hints that guide new players through the first days
 - A separate demo build (first 4 rounds, late-game content stripped out by the build script) whose save carries over to the full game
 
@@ -102,7 +106,7 @@ All rights reserved. Please do not use or redistribute the code or images withou
 | 도구 | Python (소리 합성, 번역표 생성, 밸런스 시뮬레이션) |
 | 플랫폼 | Windows |
 | 언어 | 한국어, English, 日本語, 中文 |
-| 현재 버전 | v0.34.22 (개발 중) |
+| 현재 버전 | v0.36.0 (개발 중) |
 
 이 저장소는 소개용입니다. 전체 소스는 비공개이고, 여기에는 코드 일부와 스크린샷만 있습니다.
 
@@ -130,6 +134,10 @@ All rights reserved. Please do not use or redistribute the code or images withou
 - 스킬 110개, 신용 상점, 직원 고용, 코인 시세
 - 10라운드 상환과 파산. 파산해도 신용 강화와 도감은 남습니다
 - 1인칭으로 돌아다니는 방과 동네
+- 비 오는 날엔 빗줄기, 물방울, 젖은 길, 빗소리가 나와요. 지붕 높이 지도를 만들어 지붕과 차양 밑에는 비가 안 내려요
+
+![비 오는 날](screenshots/rain.jpg)
+
 - 처음 하는 사람을 위한 독촉장, 할 일 목록, 자르기 안내
 - 4라운드까지 하는 데모판. 후반 내용은 빌드할 때 자동으로 빠지고, 데모 저장은 정식판에서 이어집니다
 
